@@ -39,3 +39,8 @@ Append an entry (date + decision + why + rejected alternatives) in the same turn
 ## 2026-12-21 Icon: a cloud with a keyhole on teal
 - It reads as private storage and stays clear at 16 px.
 - Rejected: a folder or purple, because Proton Drive's own icon has both. Stacked layers and a cloud over a disk lost their shape in the tray size.
+
+## 2026-12-21 Icon: an outlined cloud with an amber arrow on a dark tile
+- Replaces the cloud with a keyhole, which the user found ugly. The user took this one from four candidates.
+- Proton's own icon stays out of the public app. It is their trademark, and the brief asks for an icon that is clearly unofficial.
+- Rejected: layered clouds without a tile, a 3D box, and a cloud on a drive.
