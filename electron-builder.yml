@@ -1,0 +1,27 @@
+appId: io.github.firstintegral.proton-drive-desktop
+productName: proton-drive-desktop
+copyright: Copyright (c) 2026 brwsk
+directories:
+  output: release
+  buildResources: build
+files:
+  - dist/**
+  - static/**
+  - package.json
+linux:
+  target: tar.gz
+  executableName: proton-drive-desktop
+  icon: build/icons
+  category: Network
+  artifactName: ${name}-${version}-linux-${arch}.${ext}
+extraFiles:
+  - LICENSE
+  - packaging/proton-drive-desktop.desktop
+  - from: build/icon.svg
+    to: proton-drive-desktop.svg
+# Applies to the bundled-Electron tarballs only. Arch's system Electron keeps its own fuses.
+electronFuses:
+  runAsNode: false
+  enableNodeOptionsEnvironmentVariable: false
+  enableNodeCliInspectArguments: false
+  onlyLoadAppFromAsar: true

@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=Proton Drive (Unofficial)
+GenericName=Cloud Storage
+Comment=Unofficial desktop wrapper for the Proton Drive web app
+Exec=proton-drive-desktop
+Icon=proton-drive-desktop
+Terminal=false
+Categories=Network;FileTransfer;
+Keywords=proton;drive;cloud;storage;files;
+StartupNotify=true
+StartupWMClass=proton-drive-desktop

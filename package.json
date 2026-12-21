@@ -1,0 +1,32 @@
+{
+  "name": "proton-drive-desktop",
+  "version": "0.1.0",
+  "description": "Unofficial desktop wrapper for the Proton Drive web app",
+  "homepage": "https://github.com/FirstIntegral/proton-drive-desktop",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/FirstIntegral/proton-drive-desktop.git"
+  },
+  "author": "brwsk",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "main": "dist/main.js",
+  "desktopName": "proton-drive-desktop.desktop",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "npm run build && electron .",
+    "test": "tsc --noEmit && node --test 'test/*.test.ts'",
+    "dist": "npm run build && electron-builder --linux --x64 --arm64 --publish never && scripts/pack-system.sh",
+    "icons": "scripts/render-icons.sh"
+  },
+  "devDependencies": {
+    "@types/node": "24.19.5",
+    "electron": "44.13.3",
+    "electron-builder": "26.18.0",
+    "typescript": "7.1.2"
+  }
+}
