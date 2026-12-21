@@ -2,7 +2,7 @@
 
 pkgname=proton-drive-desktop-bin
 _name=proton-drive-desktop
-pkgver=0.1.0
+pkgver=0.1.1
 pkgrel=1
 pkgdesc='Unofficial desktop wrapper for the Proton Drive web app'
 arch=('any')
@@ -12,7 +12,7 @@ depends=('electron' 'hicolor-icon-theme' 'xdg-utils')
 provides=("$_name")
 conflicts=("$_name")
 source=("$url/releases/download/v$pkgver/$_name-$pkgver-system-electron.tar.gz")
-sha256sums=('6db4d16234c06c2cff2da06e18b096b3dee701c6b5422f371ecf4555bc510ec8')
+sha256sums=('9b95c55244c4ae27dad12fa6f77e91acc64e88ff9fe2c00d550f83d0608401fe')
 
 package() {
   cp -r --no-preserve=ownership usr "$pkgdir/"
