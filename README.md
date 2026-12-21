@@ -1,3 +1,5 @@
+<img src="build/icons/128x128.png" alt="" width="96">
+
 # Proton Drive (Unofficial)
 
 A small Linux desktop app for the [Proton Drive](https://drive.proton.me) web app, built with Electron.

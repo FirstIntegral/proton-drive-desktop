@@ -1,6 +1,6 @@
 {
   "name": "proton-drive-desktop",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Unofficial desktop wrapper for the Proton Drive web app",
   "homepage": "https://github.com/FirstIntegral/proton-drive-desktop",
   "repository": {

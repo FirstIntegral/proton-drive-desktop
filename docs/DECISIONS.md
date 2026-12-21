@@ -35,3 +35,7 @@ Append an entry (date + decision + why + rejected alternatives) in the same turn
 
 ## 2026-12-21 Electron 44 for the bundled archives
 - It is the version that Arch's `electron` package uses today, so both kinds of install run the same major version. npm already has 45.
+
+## 2026-12-21 Icon: a cloud with a keyhole on teal
+- It reads as private storage and stays clear at 16 px.
+- Rejected: a folder or purple, because Proton Drive's own icon has both. Stacked layers and a cloud over a disk lost their shape in the tray size.
