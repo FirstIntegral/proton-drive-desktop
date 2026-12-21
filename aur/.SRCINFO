@@ -11,6 +11,6 @@ pkgbase = proton-drive-desktop-bin
 	provides = proton-drive-desktop
 	conflicts = proton-drive-desktop
 	source = https://github.com/FirstIntegral/proton-drive-desktop/releases/download/v0.1.0/proton-drive-desktop-0.1.0-system-electron.tar.gz
-	sha256sums = 0000000000000000000000000000000000000000000000000000000000000000
+	sha256sums = 6db4d16234c06c2cff2da06e18b096b3dee701c6b5422f371ecf4555bc510ec8
 
 pkgname = proton-drive-desktop-bin
