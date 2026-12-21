@@ -1,6 +1,6 @@
 pkgbase = proton-drive-desktop-bin
 	pkgdesc = Unofficial desktop wrapper for the Proton Drive web app
-	pkgver = 0.1.1
+	pkgver = 0.1.2
 	pkgrel = 1
 	url = https://github.com/FirstIntegral/proton-drive-desktop
 	arch = any
@@ -10,7 +10,7 @@ pkgbase = proton-drive-desktop-bin
 	depends = xdg-utils
 	provides = proton-drive-desktop
 	conflicts = proton-drive-desktop
-	source = https://github.com/FirstIntegral/proton-drive-desktop/releases/download/v0.1.1/proton-drive-desktop-0.1.1-system-electron.tar.gz
-	sha256sums = 9b95c55244c4ae27dad12fa6f77e91acc64e88ff9fe2c00d550f83d0608401fe
+	source = https://github.com/FirstIntegral/proton-drive-desktop/releases/download/v0.1.2/proton-drive-desktop-0.1.2-system-electron.tar.gz
+	sha256sums = 2a909cc261f782c97a31bfe1a84c421ec7067c2eb5f9df8235ac86cf28c31956
 
 pkgname = proton-drive-desktop-bin
