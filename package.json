@@ -28,5 +28,9 @@
     "electron": "44.13.3",
     "electron-builder": "26.18.0",
     "typescript": "7.1.2"
+  },
+  "overrides": {
+    "plist": "5.0.1",
+    "tar": "8.1.12"
   }
 }
