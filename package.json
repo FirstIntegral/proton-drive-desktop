@@ -31,6 +31,9 @@
   },
   "overrides": {
     "plist": "5.0.1",
-    "tar": "8.1.12"
+    "tar": "8.1.12",
+    "app-builder-lib": {
+      "semver": "7.8.6"
+    }
   }
 }
